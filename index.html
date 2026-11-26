@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catatonia — Videojuego Interactivo</title>
+    <link rel="stylesheet" href="https://unpkg.com/papercss@1.9.2/dist/paper.min.css"/>
+    <link rel="stylesheet" href="estilos.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/addons/p5.sound.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="border split-nav">
+        <div class="nav-brand">
+          <h3><a href="index.html">CATATONIA</a></h3>
+        </div>
+        <div class="collapsible">
+          <input id="collapsible1" type="checkbox" name="collapsible1" />
+          <label for="collapsible1">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+          </label>
+          <div class="collapsible-body">
+            <ul class="inline">
+              <li><a href="index.html" class="activo">Jugar</a></li>
+              <li><a href="proceso.html">Temática y Proceso</a></li>
+              <li><a href="equipo.html">Equipo</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <div class="paper container">
+        <div class="row flex-center">
+          <div class="text-center">
+            <h1>Catatonia <span class="badge secondary">p5.js</span></h1>
+            <p class="lead">
+              “Le inyectaré este suero para poder empezar con el tratamiento.
+              Tengo que apresurarme, no tengo mucho tiempo.”
+            </p>
+          </div>
+        </div>
+
+        <div id="contenedor-juego"></div>
+
+        <div class="row">
+          <div class="sm-12 md-6 col">
+            <div class="card">
+              <div class="card-body">
+                <h4 class="card-title">Controles</h4>
+                <ul>
+                  <li>
+                    <kbd>←</kbd> / <kbd>→</kbd> o <kbd>A</kbd> / <kbd>D</kbd>:
+                    Mover al investigador
+                  </li>
+                  <li><kbd>ESPACIO</kbd>: Disparar (mantener para ráfaga)</li>
+                  <li><kbd>ENTER</kbd>: Iniciar / avanzar historia</li>
+                  <li>
+                    <kbd>R</kbd>: Reiniciar partida · <kbd>ESC</kbd>: Menú
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="sm-12 md-6 col">
+            <div class="card">
+              <div class="card-body">
+                <h4 class="card-title">Objetivo del tratamiento</h4>
+                <p class="card-text">
+                  Eliminá las oleadas de <strong>bichitos mentales</strong> a lo
+                  largo de 3 niveles antes de que rompan tus defensas o te
+                  quiten tus 3 vidas.
+                </p>
+                <a href="proceso.html" class="paper-btn btn-secondary"
+                  >Ver cómo se hizo →</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="pie-sitio">
+        Dylan Leonel Luna & Sofia Giordano · PMIW · 2026
+      </footer>
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>

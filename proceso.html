@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catatonia — Temática y Proceso</title>
+  <link rel="stylesheet" href="https://unpkg.com/papercss@1.9.2/dist/paper.min.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div class="container">
+    <nav class="border split-nav">
+      <div class="nav-brand">
+        <h3><a href="index.html">CATATONIA</a></h3>
+      </div>
+      <div class="collapsible">
+        <input id="collapsible1" type="checkbox" name="collapsible1">
+        <label for="collapsible1">
+          <div class="bar1"></div>
+          <div class="bar2"></div>
+          <div class="bar3"></div>
+        </label>
+        <div class="collapsible-body">
+          <ul class="inline">
+            <li><a href="index.html">Jugar</a></li>
+            <li><a href="proceso.html" class="activo">Temática y Proceso</a></li>
+            <li><a href="equipo.html">Equipo</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="paper container">
+      <h2>Temática y Narrativa</h2>
+      <p>
+        <strong>Catatonia</strong> combina la mecánica clásica de los <em>shooters</em> arcade tipo <em>Space Invaders</em> con una premisa clínica de urgencia: un investigador administra un suero experimental y debe combatir desde adentro las manifestaciones hostiles de la mente —representadas como “bichitos mentales”— antes de que el tiempo se agote.
+      </p>
+
+      <hr>
+
+      <h2>Proceso de Producción</h2>
+      <div class="row">
+        <div class="sm-12 md-4 col">
+          <div class="card">
+            <div class="card-header">1. Diseño y Narrativa</div>
+            <div class="card-body">
+              <p class="card-text">
+                Definimos una secuencia introductoria ilustrada con cuadros de diálogo, tres tipos visuales de enemigos y una pantalla de desenlace que cierra el arco del tratamiento.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="sm-12 md-4 col">
+          <div class="card">
+            <div class="card-header">2. Arquitectura POO en p5.js</div>
+            <div class="card-body">
+              <p class="card-text">
+                Estructuramos el motor mediante clases independientes: <code>Juego</code> (máquina de estados), <code>Jugador</code>, <code>Enemigo</code>, <code>Bala</code>, <code>Pared</code> y <code>Nivel</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="sm-12 md-4 col">
+          <div class="card">
+            <div class="card-header">3. Sonido y Balanceo</div>
+            <div class="card-body">
+              <p class="card-text">
+                Integramos <code>p5.sound</code> para música en bucle y efectos de disparo, impacto, avance de nivel, victoria y derrota, ajustando velocidades y cadencias por etapa.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3>Progresión de Niveles</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Nivel</th>
+            <th>Formación</th>
+            <th>Resistencia Enemiga</th>
+            <th>Cobertura (Paredes)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Nivel 1</td>
+            <td>3 x 8 enemigos</td>
+            <td>1 impacto</td>
+            <td>Sin paredes destructibles</td>
+          </tr>
+          <tr>
+            <td>Nivel 2</td>
+            <td>3 x 8 enemigos</td>
+            <td>2 impactos (con barra de vida)</td>
+            <td>3 paredes (5 impactos c/u)</td>
+          </tr>
+          <tr>
+            <td>Nivel 3</td>
+            <td>4 x 8 enemigos</td>
+            <td>3 impactos + mayor cadencia</td>
+            <td>4 paredes (7 impactos c/u)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="text-center margin-top-large">
+        <a href="index.html" class="paper-btn btn-primary">Volver a jugar Catatonia</a>
+      </div>
+    </div>
+
+    <footer class="pie-sitio">
+      Dylan Leonel Luna & Sofia Giordano · PMIW · 2026
+    </footer>
+  </div>
+
+</body>
+</html>

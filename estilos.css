@@ -1,0 +1,94 @@
+/* Fondo general oscuro y ajuste tipográfico */
+body {
+  background-color: #0d0b14;
+  color: #e8e6f0;
+  padding-bottom: 3rem;
+}
+
+/* Barra de navegación */
+nav.border {
+  background-color: #161224;
+  border-color: #be5aff;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+nav a {
+  color: #e8e6f0;
+}
+
+nav a:hover,
+nav a.activo {
+  color: #be5aff;
+  text-decoration: underline;
+}
+
+/* Tarjetas tipo expediente sobre fondo oscuro */
+.paper,
+.card {
+  background-color: #161224;
+  border-color: #be5aff;
+  color: #e8e6f0;
+}
+
+.card-header,
+.card-footer {
+  background-color: #1f1933;
+  border-color: #be5aff;
+}
+
+h1, h2, h3, h4 {
+  color: #d396ff;
+}
+
+/* Contenedor del canvas */
+#contenedor-juego {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1.5rem auto;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+#contenedor-juego canvas {
+  border: 3px solid #be5aff;
+  border-radius: 6px;
+  box-shadow: 0 0 25px rgba(190, 90, 255, 0.25);
+  max-width: 100%;
+  height: auto !important;
+}
+
+/* Detalles visuales */
+kbd {
+  background-color: #282042;
+  color: #fff;
+  padding: 2px 7px;
+  border: 1px solid #be5aff;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.badge.secondary {
+  background-color: #be5aff;
+  color: #0d0b14;
+}
+
+footer.pie-sitio {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #9e96b8;
+}
+
+/* Fotos de integrantes en equipo.html */
+.foto-integrante {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #be5aff;
+  display: block;
+  margin: 1rem auto 0.5rem auto;
+  box-shadow: 0 0 15px rgba(190, 90, 255, 0.25);
+}
